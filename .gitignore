@@ -1,0 +1,37 @@
+# datasets - never commit these
+*.csv
+*.xlsx
+*.json
+*.zip
+*.tar.gz
+
+# model files - can be large
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+
+# virtual environment
+.venv/
+venv/
+env/
+.env
+
+# os files
+.DS_Store
+Thumbs.db
+
+# ide files
+.vscode/
+.idea/
+*.ipynb~
