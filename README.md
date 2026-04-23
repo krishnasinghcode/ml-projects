@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.3+-orange?logo=scikit-learn&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-![Projects](https://img.shields.io/badge/Projects-1-purple)
+![Projects](https://img.shields.io/badge/Projects-2-purple)
 
 ---
 
@@ -24,6 +24,7 @@ I'm learning Machine Learning from the ground up, focusing on understanding algo
 | # | Project | Algorithm | Dataset | Key Result |
 |---|---------|-----------|---------|------------|
 | 01 | [Titanic Survival Prediction](./titanic-survival-prediction/) | Logistic Regression | Kaggle Titanic | Accuracy = 80% |
+| 02 | [House Price Prediction](./house-price-prediction/) | Linear Regression · Random Forest | Kaggle Housing | R² = 0.65 |
 
 ---
 
@@ -61,6 +62,10 @@ cd <project-name> #eg : cd titanic-survival-prediction
 
 # Install dependencies
 pip install -r requirements.txt
+
+# Download the required dataset
+# → Check the project's README.md for the dataset download link
+# → Place the CSV file in the project folder before running
 
 # Run the notebook or script
 # Change the file names accordingly
